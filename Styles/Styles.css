@@ -1,0 +1,393 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* --- 2. HEADER / HERO SECTION --- */
+.hero {
+    background: linear-gradient(180deg, #5c6975 0%, #32383e 100%);
+    color: white;
+    padding: 40px 15% 0 15%; /* CAMBIO: El tercer valor es 0 para quitar el espacio de abajo */
+    overflow: hidden; /* Evita que sombras grandes generen scroll */
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.logo img {
+    height: 45px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #cbd5e0;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    color: white;
+}
+
+.hero-content {
+    display: flex;
+    align-items: flex-end; /* CAMBIO: Alinea los elementos al fondo del contenedor */
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-img {
+    display: flex; 
+}
+
+.hero-img img {
+    width: 320px;
+    display: block; /* Quita el espacio de línea base de las imágenes */
+    margin-bottom: 0; /* Asegura que no tenga margen inferior */
+    filter: drop-shadow(0 15px 30px rgba(0,0,0,0.5));
+}
+
+.hero-text {
+    flex: 1; /* Permite que el texto ocupe el espacio restante */
+    margin-bottom: 80px; /* Esto empuja el texto hacia arriba */
+    padding-left: 20px; /* Un poco de espacio entre el teléfono y el texto */
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.hero-text p {
+    font-size: 16px;
+    color: #cbd5e0;
+    margin-bottom: 35px;
+    max-width: 500px;
+}
+
+/* --- 3. BOTONES --- */
+.buttons {
+    display: flex;
+    align-items: center; /* Centra verticalmente todos los elementos del grupo */
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.separator {
+    color: #cbd5e0;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    height: 100%; /* Ayuda al centrado vertical */
+}
+
+.work-link-container {
+    display: flex;
+    align-items: center; /* Alinea el icono y el texto en la misma línea horizontal */
+    gap: 8px;
+}
+
+.pc-icon {
+    width: 20px; /* Ajusta según el tamaño de la imagen */
+    height: auto;
+    display: block;
+}
+
+.btn-link {
+    color: white;
+    font-size: 14px;
+    text-decoration: underline;
+    line-height: 1; /* Evita espacios extra arriba/abajo del texto */
+}
+
+.btn-primary {
+    background: linear-gradient(to bottom, #4fa1db, #2b7cb7);
+    color: white;
+    padding: 12px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.btn-link {
+    color: white;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+/* --- 4. BARRA DE MARCAS --- */
+.brands-bar {
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px 15%;
+    border-bottom: 1px solid #e2e2e2;
+    position: relative; /* Para que quede sobre cualquier sombra del hero */
+    z-index: 10;
+}
+
+.brand img {
+    height: 35px;
+    opacity: 0.6;
+    filter: grayscale(100%);
+}
+
+/* --- 5. SERVICIOS --- */
+.services {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 20%;
+    gap: 40px;
+    text-align: center;
+}
+
+.service-item {
+    flex: 1;
+}
+
+.service-item .icon img {
+    width: 130px;
+    margin-bottom: 20px;
+}
+
+.service-item h3 {
+    color: #444;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.service-item p {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 25px;
+}
+
+.btn-small {
+    background-color: #5ba4e5;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+/* --- 6. PROYECTOS SELECCIONADOS --- */
+.selected-projects {
+    padding: 60px 15%;
+    background-color: white;
+    border-top: 1px solid #eee;
+}
+
+.selected-projects h2 {
+    color: #8db543;
+    font-size: 20px;
+    font-weight: normal;
+    margin-bottom: 35px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.selected-projects h2 img {
+    height: 25px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.project-card img {
+    width: 100%;
+    border: 1px solid #ddd;
+    padding: 6px;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* --- 7. FOOTER --- */
+.bottom-content {
+    background-color: #fff;
+    padding: 60px 15% 40px;
+    border-top: 1px solid #eee;
+}
+
+.bottom-content .container {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.blog-section, .twitter-section {
+    flex: 1;
+}
+
+.blog-section h3, .twitter-section h3 {
+    font-size: 18px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.blog-section h3 { color: #f39c12; }
+.twitter-section h3 { color: #3498db; }
+
+.blog-section h3 img { height: 20px; }
+
+.blog-post {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.blog-post img {
+    width: 120px;
+    height: 80px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+}
+
+.post-text h4 {
+    color: #444;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.post-text p {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+.post-text a {
+    font-size: 12px;
+    color: #3498db;
+    text-decoration: none;
+}
+
+.tweet {
+    margin-bottom: 25px;
+}
+
+.tweet p {
+    font-size: 14px;
+    color: #555;
+}
+
+.tweet span {
+    font-size: 12px;
+    color: #bbb;
+    display: block;
+    margin-top: 5px;
+}
+
+.follow-link {
+    color: #3498db;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* --- 8. COPYRIGHT Y REDES SOCIALES --- */
+.copyright-bar {
+    margin-top: 50px;
+    padding-top: 30px;
+    border-top: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.copyright-bar p {
+    font-size: 13px;
+    color: #aaa;
+}
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.social-link img {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.2s;
+}
+
+@media (max-width: 1279px){
+
+    .brands-bar{
+        background-color: aqua;
+    }
+
+    .selected-projects{
+        background-color: aqua;
+    }
+
+    .services{
+        background-color: rgba(128, 30, 209, 0.225);
+    }
+
+    .bottom-content{
+        background-color:rgba(128, 30, 209, 0.225);
+    }
+}
+
+@media (max-width: 920px){
+
+    .brands-bar{
+        background-color: rgb(219, 18, 72);
+    }
+
+    .selected-projects{
+        background-color: rgb(219, 18, 72);
+    }
+
+    .services{
+        background-color: rgba(30, 191, 209, 0.296);
+    }
+
+    .bottom-content{
+        background-color: rgba(30, 191, 209, 0.296);    }
+}
+
+@media (max-width: 768px){
+
+    .brands-bar{
+        background-color: rgba(142, 23, 202, 0.923);
+    }
+
+    .selected-projects{
+        background-color: rgba(142, 23, 202, 0.923);
+    }
+
+    .services{
+        background-color: rgba(36, 182, 44, 0.225);    
+    }
+
+    .bottom-content{
+        background-color: rgba(36, 182, 44, 0.225);   
+    }
+}
